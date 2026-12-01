@@ -1,0 +1,5 @@
+The cat is sleeping.
+The dog is running.
+I have two cats.
+The weather is nice.
+A Cat is sitting outside.
